@@ -1,0 +1,11 @@
+# Conda environment for the local visualisation step.
+# Structure prediction was run with ColabFold (AlphaFold2) on Google Colab and
+# domain annotation with the InterProScan web service, so they are not included here.
+# Versions of the original run were not recorded, so they are not pinned.
+# Create with: conda env create -f environment.yml
+name: egfr-structure
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pymol-open-source
